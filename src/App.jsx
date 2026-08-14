@@ -11,6 +11,7 @@ function App() {
         <div className="text-center mb-8">
           <h1 className="text-4xl font-extrabold text-white">
             Counter App
+            
           </h1>
 
           <p className="text-blue-200 mt-2">
